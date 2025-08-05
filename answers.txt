@@ -1,0 +1,9 @@
+           c. Use display: inline-block for the list items. (Why?):
+           as I can change the width and the height of the items as list items are block elements so if I want to make them in a row I can 
+           make the display inline only but I cant control its width or height so if I want to  control their width and height we must make
+             the display inline-block as it combines with both.
+		
+          a. Change the navbar to be position: sticky. (What’s the difference?).
+           The difference that when it was fixed it is fixed allover the page when scrolling every where but when it is sticky it is only 
+           fixed when I come to it when I scrolling and when I scroll up it it will returns to its place
+           

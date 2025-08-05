@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: brown;
+    padding: 30px;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 20px;
+}
+
+.card{
+    padding: 15px;
+    text-align: center;
+    width: 500px;
+    background: white;
+}
+.card img{
+width:  450px;
+height: 420px;
+
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}

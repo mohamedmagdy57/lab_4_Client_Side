@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-bar{
+    list-style: none;
+    background-color: rgb(46, 41, 41);
+    position: fixed;
+    width: 100vw;
+}
+.nav-bar li{
+    display: inline-block;
+    height: 60px;
+    padding: 20px 30px;
+}
+.nav-bar a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.nav-bar a:hover{
+    background-color: green ;
+}
+
+.text{
+    padding: 100px;
+}
